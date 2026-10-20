@@ -6,14 +6,14 @@
 2. Revisar los informes pertinentes en la carpeta del cliente y sus subcarpetas, identificando por el período del contenido el informe del mes anterior; la fecha de modificación o del nombre de carpeta no basta. No confundir un presupuesto con un informe de mantenimiento.
 3. Obtener la fecha actual al ejecutar el trabajo, usando `America/Argentina/Mendoza` como zona de creación salvo indicación distinta del usuario. Crear o reutilizar `Cuentas/<cliente>/AAAA-MM-DD/`. Esta fecha no define el período del informe y no debe quedar fijada a la fecha de creación de la skill.
 4. Titular el Google Doc `Informe mensual de mantenimiento — <Cliente> — <Mes Año>`, o conservar el nombre ya elegido por el usuario. Si hay un informe del mismo cliente y período, comprobar si es el trabajo actual, un borrador o una versión entregada. Reutilizar un borrador propio; si hay conflicto real, preguntar si se actualiza o se crea una nueva versión. Evitar duplicados al reintentar una creación incierta: primero buscar y leer el resultado.
-5. Crear una copia nativa del documento de ejemplo en la carpeta fechada usando la acción de copia de Drive con `parent_folder`. No crear un documento vacío ni reconstruir la plantilla vía DOCX. El entregable es un Google Doc editable; `.doc` no implica usar Word antiguo ni producir además un PDF para el cliente.
+5. Crear una copia nativa de la plantilla «Informe base mensual» (ID en [clientes.md](clientes.md)) en la carpeta fechada usando la acción de copia de Drive con `parent_folder`. No crear un documento vacío ni reconstruir la plantilla vía DOCX. El entregable es un Google Doc editable; `.doc` no implica usar Word antiguo ni producir además un PDF para el cliente.
 
 ## Forma y estructura observadas
 
-La lectura inicial encontró una pestaña (`t.0`, «Tab 1»), tipografía **Poppins**, pesos 400 y 600 y tamaños explícitos de 10 pt para metadatos, 11 pt para texto y 13/15 pt en algunos títulos. Otros tamaños y propiedades son heredados: leer la referencia completa al ejecutar, sin rellenarlos por suposición.
+La plantilla «Informe base mensual» reproduce el informe de Nutriterra de agosto 2026; la lectura inicial encontró una pestaña (`t.0`, «Tab 1»), tipografía **Poppins**, pesos 400 y 600 y tamaños explícitos de 10 pt para metadatos, 11 pt para texto y 13/15 pt en algunos títulos. Otros tamaños y propiedades son heredados: leer la referencia completa al ejecutar, sin rellenarlos por suposición.
 
 - Apertura: «Informe Mensual – Mantenimiento Web», cliente, período y servicio; título con rol `HEADING_2` y metadatos destacados.
-- «Cambios y mejoras realizadas este período», con trabajos agrupados, títulos de rol `HEADING_3` y listas explicativas.
+- «Cambios y mejoras realizadas este período», con trabajos agrupados, títulos de rol `HEADING_3` y listas explicativas. Aquí van los trabajos surgidos del chat y, como último trabajo numerado, **«Mantenimiento preventivo»** con dos viñetas: actualización de los plugins necesarios y copias de seguridad realizadas de forma semanal.
 - «Métricas de uso del sitio» y «Rendimiento general del sitio», con indicadores, observaciones y captura centrada.
 - Comparativa de métricas: tabla nativa de cuatro columnas, **Indicador / Período anterior / Período actual / Variación**. Los textos de fechas del ejemplo deben reemplazarse por las bases reales.
 - «Adquisición de usuarios y tráfico por canal», con canales, hallazgos y captura.
@@ -21,6 +21,8 @@ La lectura inicial encontró una pestaña (`t.0`, «Tab 1»), tipografía **Popp
 - «Comparación con el comportamiento histórico» como cierre analítico.
 
 La tabla comparativa inicial tiene bordes negros de 0,5 pt y padding de 5 pt; la de páginas tiene bordes gris verdoso de 0,75 pt, padding horizontal de 9 pt y vertical de 6 pt. Son firmas observadas, no reglas para uniformar todo el documento. Copiar la geometría y estilos del elemento pertinente; no rediseñar ni normalizar diferencias del ejemplo sin una necesidad concreta. Conservar márgenes, listas, estilos, encabezados, pies y elementos visuales que efectivamente existan. El número de filas, de trabajos y de capturas se adapta a los datos actuales.
+
+Las secciones de métricas (desde «Métricas de uso del sitio» hasta «Comparación con el comportamiento histórico») dependen de que el cliente tenga GA4 o Search Console. Sin métricas, eliminarlas completas de la copia, incluidas tablas y capturas. Con solo una fuente, conservar las secciones que esa fuente pueda sostener y adaptar sus títulos y contenido; por ejemplo, Search Console no alimenta la tabla de canales de GA4.
 
 Añadir **«Comparación de arreglos con el mes anterior»** después de los trabajos y **«Propuestas de mejora»** al cierre, reutilizando los estilos de títulos, párrafos y tablas del ejemplo. Son extensiones pedidas por el usuario, no motivo para cambiar el diseño. Si no hay mejoras justificadas, decirlo brevemente en vez de inventarlas.
 

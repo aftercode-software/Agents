@@ -9,7 +9,7 @@ agente con su skill; las reglas de cada uno viven en su `AGENTS.md` y en su
 | `Relevamiento/` | `relevamiento` | Bajar una idea a tierra: alcance, arquitectura, costos operativos |
 | `Presupuestos/` | `aftercode-presupuesto-integral` | Presupuestos comerciales de punta a punta, con horas y Drive |
 | `Harness/` | `aftercode-harness-preparer` | Instalar el harness SDD (`harness-base`) en repos de un proyecto |
-| `Informes-Mantenimiento/` | `informes-mantenimiento` | Informe mensual de mantenimiento de un cliente en Drive (en desarrollo) |
+| `Informes-Mantenimiento/` | `informes-mantenimiento` | Informe mensual de mantenimiento desde el chat de WhatsApp, copiado de la plantilla en Drive |
 | `Linkedin/` | `linkedin` | Posts para el perfil personal de LinkedIn de Matías |
 | `Instagram/` | `instagram` | Contenido semanal de Instagram de Aftercode |
 | `Nicho/` | — (solo `AGENTS.md`) | Análisis de negocio y procesos de un nicho |
