@@ -1,0 +1,49 @@
+/* Estilo Aftercode para animaciones de reels (1080x1920). Fuentes en ../fonts (las copia preparar.py). */
+@font-face{font-family:P;src:url(../fonts/Poppins-Medium.ttf);font-weight:500}
+@font-face{font-family:P;src:url(../fonts/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:P;src:url(../fonts/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:P;src:url(../fonts/Poppins-ExtraBold.ttf);font-weight:800}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:P;background:#16161d;color:#fff;position:relative}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 15%,#f30c7033,transparent 45%),radial-gradient(circle at 10% 70%,#f30c701a,transparent 40%)}
+.wrap{position:absolute;left:90px;right:90px;top:260px}
+.label{color:#9ca3af;font-weight:600;font-size:34px;letter-spacing:4px;text-transform:uppercase;margin-bottom:28px}
+.bubble{background:#fff;color:#16161d;border-radius:36px 36px 36px 8px;padding:34px 40px;font-size:44px;font-weight:600;width:820px;box-shadow:0 20px 60px #0008}
+.time{color:#9ca3af;font-size:28px;font-weight:500;margin-top:14px}
+.card{margin-top:60px;background:#fff;color:#16161d;border-radius:28px;overflow:hidden;width:900px;box-shadow:0 30px 80px #000a;position:relative}
+.card .head{background:#f30c70;color:#fff;font-weight:800;font-size:40px;letter-spacing:6px;padding:26px 44px}
+.card .row{display:flex;justify-content:space-between;padding:22px 44px;font-size:34px;font-weight:500;border-bottom:2px solid #e5e7eb}
+.card .row b{font-weight:700}
+.stamp{position:absolute;right:30px;top:960px;transform:rotate(-12deg);border:10px solid #f30c70;color:#f30c70;font-weight:800;font-size:58px;line-height:1.05;padding:18px 30px;border-radius:18px;background:#16161dE6;text-align:center;letter-spacing:2px}
+.col{border-radius:32px;padding:44px;width:900px}
+.ped{background:#2a2a33;border:3px solid #9ca3af55}
+.nec{background:#f30c70}
+.col .t{font-size:34px;font-weight:700;letter-spacing:4px;opacity:.85}
+.col .v{font-size:64px;font-weight:800;margin-top:12px;line-height:1.1}
+.neq{font-size:150px;font-weight:800;color:#f30c70;text-align:center;line-height:1;margin:26px 0}
+.hidden{visibility:hidden}
+
+body{background:#16161d;background-image:linear-gradient(#ffffff07 2px,transparent 2px),linear-gradient(90deg,#ffffff07 2px,transparent 2px);background-size:72px 72px}
+@keyframes in{from{opacity:0;transform:translateY(30px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes nodeOn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@keyframes slideUp{from{opacity:0;transform:translateY(420px)}to{opacity:1;transform:none}}
+@keyframes rowIn{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:none}}
+@keyframes slam{0%{opacity:0;transform:rotate(-12deg) scale(3)}60%{opacity:1;transform:rotate(-12deg) scale(.92)}100%{opacity:1;transform:rotate(-12deg) scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-6px)}60%{transform:translate(-8px,4px)}80%{transform:translate(5px,-2px)}}
+@keyframes out{to{opacity:0;transform:scale(.85)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeOut{from{opacity:1}to{opacity:0}}
+@keyframes hdr{from{opacity:0;transform:translateY(-60px)}to{opacity:1;transform:none}}
+@keyframes grow{from{width:0}to{width:100%}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #f30c7000}50%{box-shadow:0 0 0 22px #f30c7055}}
+.B{animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.9,.25,1.15)}
+.hdr{position:absolute;top:150px;left:0;right:0;text-align:center;font-weight:800;font-size:66px;line-height:1.08}
+.hdr span{color:#f30c70}
+.chips{position:absolute;top:350px;left:0;right:0;height:80px}
+.chip{position:absolute;left:0;right:0;margin:0 auto;width:max-content;display:flex;align-items:center;gap:16px;background:#22222b;border:2px solid #ffffff1f;border-radius:999px;padding:10px 26px 10px 10px;font-size:32px;font-weight:600;white-space:nowrap}
+.chip b{background:#f30c70;border-radius:999px;padding:6px 18px;font-weight:800;font-size:28px}
+.row2{display:flex;align-items:center;gap:22px;background:#22222b;border:2px solid #ffffff1f;border-radius:28px;padding:22px 30px;font-size:38px;font-weight:600;width:900px;margin:0 auto 18px}
+.row2 .k{color:#9ca3af;font-weight:500}.row2 .v{margin-left:auto;font-weight:800}
+.qnode{width:190px;height:190px;border-radius:30px;background:#22222b;border:3px dashed #9ca3af88;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#9ca3af}

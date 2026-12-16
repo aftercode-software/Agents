@@ -62,6 +62,19 @@ La automatización repetible puede hacerse con **Google Analytics Data API**, co
 
 Esto es una vía posible, **no una integración implementada por esta skill**. No crear cuentas de servicio, claves, accesos, etiquetas o tareas programadas sin una solicitud específica. No guardar secretos en el repositorio.
 
-Si el cliente no tiene Analytics, indicar «Métricas de uso no disponibles para este período» y completar los trabajos con las otras fuentes. Proponer configurar medición si es útil; no prometer reconstruir tráfico de un período no medido. Otras fuentes como estadísticas del hosting o Search Console deben nombrarse y no presentarse como sesiones de GA4.
+Si el cliente no tiene Analytics ni Search Console, no incluir secciones de métricas en el informe (ver [drive-y-plantilla.md](drive-y-plantilla.md)) y avisar al usuario de su ausencia. Proponer configurar medición si es útil; no prometer reconstruir tráfico de un período no medido. Otras fuentes como estadísticas del hosting deben nombrarse y no presentarse como sesiones de GA4.
+
+## Google Search Console
+
+Search Console mide cómo aparece el sitio en la búsqueda de Google, no visitantes del sitio. Sus indicadores del informe de **Rendimiento**:
+
+| Etiqueta | Distinción necesaria |
+| --- | --- |
+| Clics | Clics desde resultados de Google hacia el sitio; no equivalen a sesiones ni usuarios de GA4. |
+| Impresiones | Veces que una URL del sitio apareció en resultados; no implica que se viera. |
+| CTR | Clics / impresiones, en porcentaje; sus cambios se expresan en puntos porcentuales. |
+| Posición media | Posición promedio en resultados; un número menor es mejor posición. No es una cantidad: no usar la calculadora para su variación, informar la diferencia. |
+
+Registrar propiedad (dominio o prefijo de URL), tipo de búsqueda (web por defecto) e intervalo. Search Console trabaja en hora del Pacífico y sus datos recientes pueden ser preliminares: si el período termina hace menos de tres días, avisarlo. Las tablas de **Consultas** y **Páginas** sirven para explicar qué búsquedas traen tráfico; las consultas con pocos datos se ocultan por privacidad, así que sus filas no suman el total. Presentar Search Console en su propio bloque o tabla, sin mezclar sus clics con sesiones de GA4. Aplicar las mismas reglas de capturas, lectura directa y comparación de este documento.
 
 Fuentes técnicas verificadas al crear el agente: [Inicio de Google Analytics API](https://developers.google.com/analytics/devguides/reporting/data/v1/quickstart) y [dimensiones y métricas](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema). Revalidar documentación al implementar una integración.

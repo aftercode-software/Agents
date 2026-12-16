@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edición de reels Aftercode"
+  short_description: "Edita los videos a cámara de Matías con el estilo aprobado de Aftercode."
+  default_prompt: "Usa $edicion-reels para editar el video crudo que está en Descargas con su guion."
