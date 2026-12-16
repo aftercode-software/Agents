@@ -1,0 +1,35 @@
+<!doctype html>
+<!--
+Plantilla de animación Aftercode (1080x1920, 30 fps).
+- Cada elemento entra con una animación CSS cuyo delay (en segundos) es el tiempo de la palabra
+  que lo nombra. Sacar esos tiempos con: montar.py plan.json --tiempos
+- No usar animaciones infinitas largas ni zoom lento sobre todo el cuadro.
+- render_anim.py abre esta página con #<segundo> y el script de abajo congela todas las
+  animaciones en ese instante.
+-->
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="estilo.css"></head><body>
+
+<!-- Encabezado fijo con el gancho (en todas las partes OFF del video) -->
+<div class="hdr">¿TE COTIZARON<br><span>SIN CONOCERTE?</span></div>
+
+<!-- Indicador de progreso: un chip por paso; entra con pop y sale con fadeOut -->
+<div class="chips">
+  <div class="chip B" style="opacity:0;animation:pop .25s 1.0s both, fadeOut .15s 2.0s forwards"><b>PASO 1/3</b>Primer paso</div>
+  <div class="chip B" style="opacity:0;animation:pop .25s 2.0s both"><b>PASO 2/3</b>Segundo paso</div>
+</div>
+
+<!-- Zona de contenido: de 520 a ~1250 px; debajo van los subtítulos -->
+<div style="position:absolute;top:520px;left:0;right:0">
+  <div class="row2 B" style="animation:in .3s .2s both">📩 <span class="k">Elemento que entra</span><span class="v">10:02</span></div>
+  <div class="card B" style="margin:30px auto 0;width:900px;animation:slideUp .45s .8s both">
+    <div class="head">TARJETA</div>
+    <div class="row" style="animation:rowIn .25s 1.1s both"><span>Fila</span><b>Valor</b></div>
+  </div>
+  <div class="stamp" style="top:420px;right:60px;animation:slam .3s 1.6s both cubic-bezier(.5,0,.75,1)">SELLO</div>
+</div>
+
+<script>
+const t = parseFloat(location.hash.slice(1) || 0);
+document.getAnimations().forEach(a => { a.pause(); a.currentTime = t * 1000; });
+</script>
+</body></html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Aftercode"
+  short_description: "Ideas, hooks, guiones, edición y flujo TikTok → Instagram con Matías a cámara."
+  default_prompt: "Usa $marketing para armar los guiones de la semana para TikTok con Matías a cámara."
